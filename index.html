@@ -7,6 +7,12 @@
 <meta name="description" content="Buscamos personas con Android para probar gratis nuestro juego de gatos durante 14 días.">
 <meta property="og:title" content="Se buscan humanos con Android">
 <meta property="og:description" content="Prueba gratis Felinos Anónimos, un juego de gatos traviesos.">
+<meta property="og:url" content="https://estudio-ginger.github.io/felinos/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://estudio-ginger.github.io/felinos/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffcb48">
 <link rel="icon" href="icono.png">
@@ -51,6 +57,10 @@ li,.card{position:relative}
 .go.off{background:#d9ccb0;color:#5b4d60;box-shadow:none}
 :focus-visible{outline:4px solid #1d5fd1;outline-offset:3px}
 .card{margin-top:28px}
+.go.wa{background:#157f43}
+.otra{display:block;width:100%;min-height:48px;margin-top:14px;font:inherit;border:3px solid var(--ink);border-radius:16px;background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.otra:active{background:var(--sun)}
+ol+.card{margin-top:16px}
 .lista{display:block}
 .lista label{display:flex;gap:12px;align-items:center;min-height:48px;padding:6px 0;border-top:2px dashed #cbb68a;cursor:pointer}
 .lista input{flex:none;width:26px;height:26px;margin:0;accent-color:#118f92}
@@ -82,6 +92,7 @@ footer img{width:220px;margin:0 auto 10px}
     <li><h2 data-t="b1">2. Acepta la prueba</h2><p data-t="b2">Usa la misma cuenta. Toca el botón para convertirte en probador.</p><a class="go" data-u="https://play.google.com/apps/testing/cl.gingeraventuras.juego" data-t="b3">Aceptar la prueba</a></li>
     <li><h2 data-t="c1">3. Instala y juega</h2><p data-t="c2">Si Google Play no lo muestra, espera unos minutos y vuelve a tocar.</p><a class="go" data-u="https://play.google.com/store/apps/details?id=cl.gingeraventuras.juego" data-t="c3">Abrir Google Play</a></li>
   </ol>
+  <section class="card"><h2 data-t="i1">Invita a un amigo</h2><p data-t="i2">Necesitamos más humanos para poder publicar el juego. Sirve cualquiera con Android.</p><a class="go wa" id="wa" href="https://wa.me/" target="_blank" rel="noopener" data-t="i3">Invitar por WhatsApp</a><button class="otra" id="otra" type="button" data-t="i4" hidden>Compartir por otra app</button></section>
   <section class="card"><h2 data-t="d1">Lo que más ayuda</h2><p data-t="d2">No te salgas de la prueba ni borres el juego por 14 días, y juega un ratito varios días.</p><p data-t="d3">Si algo falla o no se entiende, escríbelo en los comentarios privados del juego en Google Play, o respóndele a quien te invitó.</p><p data-t="d4">Por ahora no está disponible en el Espacio Económico Europeo ni en el Reino Unido, ni para iPhone.</p></section>
   <section class="card"><h2 data-t="v1">¿Un minuto libre?</h2><p data-t="v2">Bota todo lo que puedas de la mesa sin que te pillen. Se juega aquí mismo, en cualquier celular.</p><a class="go" id="vaso" href="vaso/" style="background:#118f92" data-t="v3">Jugar «Bota el vaso»</a></section>
   <section class="card lista" id="lista"><h2 data-t="e1">14 travesuras para 14 días</h2><p data-t="e2">Hazlas en el orden que quieras y márcalas aquí. Lo marcado se guarda solo en este celular.</p><p id="cuenta" aria-live="polite"></p><div id="tareas"></div></section>
@@ -89,7 +100,7 @@ footer img{width:220px;margin:0 auto 10px}
 <footer><img src="logo.webp" width="620" height="470" alt="Felinos Anónimos"><p data-t="f">No culpes al gato.</p></footer>
 <script>
 {
-const EN={h1:"Humans with Android wanted",sub:"Help us test Felines Anonymous for free, a game where you are a very naughty cat.",wait:"The test isn't open yet. You can do step 1 now. Come back to this page soon for the other two.",a1:"1. Join the group",a2:"Sign in with the Google account you use on your phone and tap “Join group”.",a3:"Join the group",b1:"2. Accept the test",b2:"Use the same account. Tap the button to become a tester.",b3:"Accept the test",c1:"3. Install and play",c2:"If Google Play doesn't show it, wait a few minutes and tap again.",c3:"Open Google Play",d1:"What helps the most",d2:"Stay in the test and keep the game installed for 14 days, and play a little on several days.",d3:"If something breaks or confuses you, write it in the private feedback box on the game's Google Play page, or reply to whoever invited you.",d4:"It isn't available in the European Economic Area or the UK yet, or on iPhone.",v1:"Got a minute?",v2:"Knock everything you can off the table without getting caught. Play right here, on any phone.",v3:"Play “Knock it off”",e1:"14 bits of mischief for 14 days",e2:"Do them in any order and tick them off here. Your ticks are saved only on this phone.",f:"Don't blame the cat."};
+const EN={h1:"Humans with Android wanted",sub:"Help us test Felines Anonymous for free, a game where you are a very naughty cat.",wait:"The test isn't open yet. You can do step 1 now. Come back to this page soon for the other two.",a1:"1. Join the group",a2:"Sign in with the Google account you use on your phone and tap “Join group”.",a3:"Join the group",b1:"2. Accept the test",b2:"Use the same account. Tap the button to become a tester.",b3:"Accept the test",c1:"3. Install and play",c2:"If Google Play doesn't show it, wait a few minutes and tap again.",c3:"Open Google Play",i1:"Invite a friend",i2:"We need more humans before we can release the game. Anyone with Android can help.",i3:"Invite on WhatsApp",i4:"Share with another app",d1:"What helps the most",d2:"Stay in the test and keep the game installed for 14 days, and play a little on several days.",d3:"If something breaks or confuses you, write it in the private feedback box on the game's Google Play page, or reply to whoever invited you.",d4:"It isn't available in the European Economic Area or the UK yet, or on iPhone.",v1:"Got a minute?",v2:"Knock everything you can off the table without getting caught. Play right here, on any phone.",v3:"Play “Knock it off”",e1:"14 bits of mischief for 14 days",e2:"Do them in any order and tick them off here. Your ticks are saved only on this phone.",f:"Don't blame the cat."};
 const T=[...document.querySelectorAll('[data-t]')],ES={};
 T.forEach(e=>ES[e.dataset.t]=e.textContent);
 const L=[["Bota el vaso del borde de la mesa","Knock the glass off the edge of the table"],["Pide caricias hasta aburrirte","Demand petting until you're tired of it"],["Escóndete en una caja","Hide in a box"],["Sal por la terraza y vuelve antes que tus humanos","Slip out through the balcony and get back before your humans"],["Mira feo a Don Memo, el jardinero","Glare at Don Memo, the gardener"],["Róbate el pollo asado con la pandilla","Steal the roast chicken with the gang"],["Arma un auto con una caja y corre una carrera","Build a box car and run a race"],["Salta un auto en patineta","Jump over a car on the skateboard"],["Sácate una foto con marco «Se busca»","Take a photo with the “Wanted” frame"],["Gana tres niveles de un minijuego","Beat three levels of a minigame"],["Sal con otro gato","Go out as a different cat"],["Vístelo con algo que ningún gato pidió","Dress it in something no cat asked for"],["Busca la reunión de noche","Find the night meeting"],["Cuéntanos una cosa que no se entendió","Tell us one thing that was confusing"]];
@@ -98,7 +109,7 @@ const cuenta=l=>document.getElementById('cuenta').textContent=l==='en'?`${H.leng
 const lista=l=>{const d=document.getElementById('tareas');d.textContent='';L.forEach((t,i)=>{const b=document.createElement('label'),c=document.createElement('input'),s=document.createElement('span');c.type='checkbox';c.id='t'+i;c.checked=H.includes(i);b.classList.toggle('si',c.checked);s.textContent=t[l==='en'?1:0];c.onchange=()=>{H=c.checked?[...H,i]:H.filter(x=>x!==i);try{localStorage.setItem('travesuras',JSON.stringify(H))}catch{}cuenta(l);marca(b,c)};b.append(c,s);d.append(b)});cuenta(l)};
 // Animaciones al tocar. El enlace se abre solo y al instante: nada de esto lo espera.
 const quieto=matchMedia('(prefers-reduced-motion:reduce)'),PASOS=[...document.querySelectorAll('ol .go')];
-const GRITO={a3:['¡PAF!','BAP!'],b3:['¡MIAU!','MEOW!'],c3:['¡A JUGAR!',"LET'S PLAY!"],v3:['¡YO NO FUI!',"WASN'T ME!"]};
+const GRITO={a3:['¡PAF!','BAP!'],b3:['¡MIAU!','MEOW!'],c3:['¡A JUGAR!',"LET'S PLAY!"],v3:['¡YO NO FUI!',"WASN'T ME!"],i3:['¡MÁS HUMANOS!','MORE HUMANS!']};
 const BRAZO='<svg viewBox="0 0 210 84" fill="none" stroke="#302438" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M225 16H78q-14 0-14 26t14 26h147z" fill="#a8703c"/><path d="M118 18l-7 20M150 18l-7 24M182 18l-7 20M130 66l-5-13M164 66l-5-15" stroke="#4a2c1c" stroke-width="9"/><path d="M92 14C70 6 44 4 24 14 8 20 2 32 3 43s7 22 23 28c20 8 46 5 66-1 7-18 7-38 0-56z" fill="#fff"/><path d="M6 32q12-4 22 1M5 50q12 3 23-2" /></svg>';
 const nace=(donde,clase,x,y)=>{const e=document.createElement('div');e.className=clase;e.setAttribute('aria-hidden','true');if(x!==undefined){e.style.left=x+'px';e.style.top=y+'px'}donde.append(e);return e};
 const vuela=(e,k,o)=>{const a=e.animate(k,{fill:'both',...o});a.onfinish=a.oncancel=()=>e.remove()};
@@ -159,7 +170,10 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden||!volver)re
 const open=document.body.dataset.abierta==='si';
 document.getElementById('espera').hidden=open;
 document.getElementById('lista').hidden=!open;
-const set=l=>{document.documentElement.lang=l;lista(l);document.getElementById('vaso').href='vaso/?l='+l;const g=document.querySelector('footer img');g.src=l==='en'?'logo-en.webp':'logo.webp';g.alt=l==='en'?'Felines Anonymous':'Felinos Anónimos';T.forEach(e=>e.textContent=(l==='en'?EN:ES)[e.dataset.t]);
+const INVITA={es:'¿Me ayudas a probar un juego de gatos? 🐾 Es gratis y para Android. Son tres pasos, y hay que dejarlo instalado 14 días:',en:'Can you help test a cat game? 🐾 It\'s free and for Android. Three steps, and you keep it installed for 14 days:'},ENLACE='https://estudio-ginger.github.io/felinos/';
+const enlace=l=>ENLACE+'?l='+l;
+const otra=document.getElementById('otra');otra.hidden=!navigator.share;otra.onclick=()=>{const l=document.documentElement.lang;contentos();navigator.share({text:INVITA[l]+' '+enlace(l)}).catch(()=>{})};
+const set=l=>{document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(INVITA[l]+' '+enlace(l));document.documentElement.lang=l;lista(l);document.getElementById('vaso').href='vaso/?l='+l;const g=document.querySelector('footer img');g.src=l==='en'?'logo-en.webp':'logo.webp';g.alt=l==='en'?'Felines Anonymous':'Felinos Anónimos';T.forEach(e=>e.textContent=(l==='en'?EN:ES)[e.dataset.t]);
  document.querySelectorAll('[data-u]').forEach(a=>{if(open){a.href=a.dataset.u;a.target='_blank';a.rel='noopener'}else{a.classList.add('off');a.textContent=l==='en'?'Coming soon':'Muy pronto'}});
  for(const i of['es','en'])document.getElementById(i).setAttribute('aria-pressed',i===l)};
 document.getElementById('es').onclick=()=>set('es');document.getElementById('en').onclick=()=>set('en');
